@@ -1,0 +1,14 @@
+# Interactive development environment
+notebook
+jupyterlab
+
+# Data manipulation & Analysis
+numpy
+pandas
+
+# Visualization
+matplotlib
+seaborn
+
+# Dataset loading, preprocessing, metrics, dimensionality reduction
+scikit-learn
